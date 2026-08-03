@@ -74,6 +74,51 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.participants-section {
+  margin-top: 10px;
+}
+
+.participants-list {
+  list-style: none;
+  margin-top: 5px;
+  padding: 0;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9em;
+  color: #555;
+}
+
+.participant-item:last-child {
+  border-bottom: none;
+}
+
+.no-participants {
+  font-size: 0.9em;
+  color: #999;
+  font-style: italic;
+}
+
+.unregister-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #c62828;
+  font-size: 1em;
+  padding: 2px 4px;
+  border-radius: 3px;
+  line-height: 1;
+}
+
+.unregister-btn:hover {
+  background-color: #ffebee;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
